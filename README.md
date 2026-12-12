@@ -2,7 +2,7 @@
 
 Genshin Impact karakterlerini takip etmek, sahip olunan veya hedeflenen karakterleri işaretlemek, minimum kullanılabilir stat hedeflerini izlemek ve Resin/Mora harcamalarını optimize etmek için geliştirilmiş web uygulaması.
 
-**Canlı Demo:** [Netlify linki 5. adımdan sonra eklenecek]
+**Canlı Demo:** [https://leyline-axge.netlify.app/]
 
 ## Özellikler
 
@@ -23,7 +23,7 @@ Genshin Impact karakterlerini takip etmek, sahip olunan veya hedeflenen karakter
 ## Kurulum
 
 ```bash
-git clone [https://github.com/KULLANICI_ADIN/LeyLine.git](https://github.com/KULLANICI_ADIN/LeyLine.git)
+git clone [https://github.com/ecenurektas/LeyLine.git](https://github.com/ecenurektas/LeyLine.git)
 cd LeyLine
 npm install
 npm run dev
